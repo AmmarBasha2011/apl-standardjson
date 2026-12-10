@@ -3,7 +3,7 @@
  "package": "standardjson",
  "version": "1.0.0",
  "title": "مكتبة standardjson للغة APL",
- "description": "مكتبة standardjson للغة APL. كلمات عربية للغة APL تلف حزمة standardjson.",
+ "description": "ترميز JSON مطابق للمعايير بأسماء عربية: التواريخ والأنواع.",
  "entry": "standardjson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
